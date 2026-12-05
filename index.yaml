@@ -11244,6 +11244,34 @@ entries:
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
+          description: update tailscale to v1.106.4
+    apiVersion: v2
+    appVersion: v1.106.4
+    created: "2026-12-05T17:32:52.876737945Z"
+    dependencies:
+    - name: common
+      repository: https://johanneskastl.github.io/helm-charts/
+      version: 5.0.5
+    description: Run a tailscale subnet router in Kubernetes
+    digest: 84a2a4349fb5cdece05ab13b5ad3b4e8d8ab1de46248f164208c02f3d937d391
+    home: https://github.com/johanneskastl/helm-charts/tree/main/charts/tailscale
+    keywords:
+    - tailscale
+    - vpn
+    - wireguard
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - email: git@johannes-kastl.de
+      name: johanneskastl
+    name: tailscale
+    sources:
+    - https://github.com/tailscale/tailscale
+    urls:
+    - https://github.com/johanneskastl/helm-charts/releases/download/tailscale-0.39.0/tailscale-0.39.0.tgz
+    version: 0.39.0
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
           description: update tailscale to v1.104.7
     apiVersion: v2
     appVersion: v1.104.7
@@ -18730,4 +18758,4 @@ entries:
     urls:
     - https://github.com/johanneskastl/helm-charts/releases/download/wallabag-8.0.0/wallabag-8.0.0.tgz
     version: 8.0.0
-generated: "2026-12-05T17:25:15.133281392Z"
+generated: "2026-12-05T17:32:52.877686235Z"
