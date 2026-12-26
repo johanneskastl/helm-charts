@@ -1,6 +1,6 @@
 # blocky
 
-![Version: 11.52.0](https://img.shields.io/badge/Version-11.52.0-informational?style=flat-square) ![AppVersion: v0.38.0](https://img.shields.io/badge/AppVersion-v0.38.0-informational?style=flat-square)
+![Version: 11.53.0](https://img.shields.io/badge/Version-11.53.0-informational?style=flat-square) ![AppVersion: v0.39.0](https://img.shields.io/badge/AppVersion-v0.39.0-informational?style=flat-square)
 
 DNS proxy as ad-blocker for local network
 
@@ -104,6 +104,20 @@ All notable changes to this Helm chart will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+### Version 11.53.0
+
+#### Added
+
+N/A
+
+#### Changed
+
+* update blocky to v0.39.0
+
+#### Fixed
+
+N/A
 
 ### Version 11.49.0
 
