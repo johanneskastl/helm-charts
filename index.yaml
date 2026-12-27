@@ -7395,6 +7395,34 @@ entries:
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
+          description: update heimdall to v2.8.8-ls379
+    apiVersion: v2
+    appVersion: v2.8.8-ls379
+    created: "2026-12-27T08:57:31.8719358Z"
+    dependencies:
+    - name: common
+      repository: https://johanneskastl.github.io/helm-charts/
+      version: 5.0.5
+    description: An Application dashboard and launcher
+    digest: 61f7e86782576729c8d47d98a8dc23f7ecc6854b5d3b1dea5dc0270bff122ca0
+    home: https://github.com/johanneskastl/helm-charts/tree/main/charts/heimdall
+    icon: https://i.imgur.com/mM4tcO5.png
+    keywords:
+    - heimdall
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: git@johannes-kastl.de
+      name: johanneskastl
+    name: heimdall
+    sources:
+    - https://hub.docker.com/r/linuxserver/heimdall/
+    - https://github.com/linuxserver/heimdall
+    urls:
+    - https://github.com/johanneskastl/helm-charts/releases/download/heimdall-9.5.15/heimdall-9.5.15.tgz
+    version: 9.5.15
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
           description: update heimdall to v2.8.5-ls377
     apiVersion: v2
     appVersion: v2.8.5-ls377
@@ -19195,4 +19223,4 @@ entries:
     urls:
     - https://github.com/johanneskastl/helm-charts/releases/download/wallabag-8.0.0/wallabag-8.0.0.tgz
     version: 8.0.0
-generated: "2026-12-26T20:53:23.144744338Z"
+generated: "2026-12-27T08:57:31.873688756Z"
