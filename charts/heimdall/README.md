@@ -1,6 +1,6 @@
 # heimdall
 
-![Version: 9.5.15](https://img.shields.io/badge/Version-9.5.15-informational?style=flat-square) ![AppVersion: v2.8.8-ls379](https://img.shields.io/badge/AppVersion-v2.8.8--ls379-informational?style=flat-square)
+![Version: 9.5.16](https://img.shields.io/badge/Version-9.5.16-informational?style=flat-square) ![AppVersion: v2.8.10-ls380](https://img.shields.io/badge/AppVersion-v2.8.10--ls380-informational?style=flat-square)
 
 An Application dashboard and launcher
 
@@ -95,6 +95,20 @@ All notable changes to this Helm chart will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+### Version 9.5.16
+
+#### Added
+
+N/A
+
+#### Changed
+
+* update heimdall to v2.8.10-ls380
+
+#### Fixed
+
+N/A
 
 ### Version 9.5.15
 
