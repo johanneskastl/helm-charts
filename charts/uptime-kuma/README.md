@@ -1,6 +1,6 @@
 # uptime-kuma
 
-![Version: 3.5.6](https://img.shields.io/badge/Version-3.5.6-informational?style=flat-square) ![AppVersion: 2.5.13](https://img.shields.io/badge/AppVersion-2.5.13-informational?style=flat-square)
+![Version: 3.5.7](https://img.shields.io/badge/Version-3.5.7-informational?style=flat-square) ![AppVersion: 2.5.14](https://img.shields.io/badge/AppVersion-2.5.14-informational?style=flat-square)
 
 A fancy self-hosted monitoring tool for your websites and applications
 
@@ -90,6 +90,20 @@ All notable changes to this Helm chart will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+### Version 3.5.7
+
+#### Added
+
+N/A
+
+#### Changed
+
+* update uptime-kuma to 2.5.14
+
+#### Fixed
+
+N/A
 
 ### Version 3.5.6
 
